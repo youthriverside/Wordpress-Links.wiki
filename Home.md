@@ -26,5 +26,5 @@ In order to better optimize SEO It is convenient to submit links and easy to ope
       }
 ?>
 ```
-· qianzhui·变量中填写网站域名  
-` houzhui· 如无改变则无需修改  
+·qianzhui·变量中填写网站域名  
+`houzhui· 如无改变则无需修改  
